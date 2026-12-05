@@ -1,6 +1,6 @@
 'use client';
 
-import { Book, Search, History, HelpCircle } from 'lucide-react';
+import { Search, History, HelpCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ThemeToggle } from '@/components/ThemeToggle';
 
@@ -26,37 +26,48 @@ const Header = ({ onOpenHistory, onBrowseVerses, onHowItWorks }: HeaderProps) =>
           className="flex items-center gap-2 sm:gap-3 cursor-pointer select-none shrink-0"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
-          <div className="relative p-1.5 sm:p-2 bg-gradient-primary rounded-lg shadow-divine">
-            <Book className="h-5 w-5 sm:h-6 sm:w-6 text-primary-foreground" />
-            {/* Festive Christmas Santa Cap */}
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 40 34"
-              className="absolute -top-2.5 -left-2 h-5 w-6 sm:h-6 sm:w-7 drop-shadow-sm pointer-events-none"
-              aria-hidden="true"
-            >
-              <path
-                d="M14 25 C12.5 19, 9.5 17, 6.5 19.5 C4.5 12, 10.5 6, 19.5 6 C26.5 6, 31 11, 30.5 18 Z"
-                fill="#dc2626"
-              />
-              <path
-                d="M14.5 21 C12.5 16.5, 13.5 11.5, 18 9.5"
-                fill="none"
-                stroke="#7f1d1d"
-                strokeWidth="1.4"
-                strokeLinecap="round"
-                opacity="0.4"
-              />
-              <circle cx="5.8" cy="21" r="3.8" fill="#ffffff" />
-              <rect
-                x="11"
-                y="19"
-                width="21"
-                height="7"
-                rx="3.5"
-                transform="rotate(-30 21.5 22.5)"
-                fill="#ffffff"
-              />
+          <div className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl shadow-divine overflow-hidden shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" className="h-full w-full" aria-label="VerseFinder logo">
+              <defs>
+                <linearGradient id="hdrBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stopColor="#5ca1ff" />
+                  <stop offset="100%" stopColor="#3b82f6" />
+                </linearGradient>
+                <linearGradient id="hdrHatGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+                  <stop offset="0%" stopColor="#f87171" />
+                  <stop offset="35%" stopColor="#dc2626" />
+                  <stop offset="100%" stopColor="#991b1b" />
+                </linearGradient>
+              </defs>
+              <rect width="128" height="128" rx="30" fill="url(#hdrBgGrad)" />
+              <g fill="none" stroke="#ffffff" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M36 45h19a10 10 0 0 1 10 10v41a10 10 0 0 0-10-10H36z" />
+                <path d="M94 45H75a10 10 0 0 0-10 10v41a10 10 0 0 1 10-10h19z" />
+              </g>
+              <g>
+                <path
+                  d="M30 42 C28 34, 24 31, 20 34 C18 24.5, 25.5 17, 37 17 C46.5 17, 52 24, 51 32.5 Z"
+                  fill="url(#hdrHatGrad)"
+                />
+                <path
+                  d="M31 36 C28.5 30, 29.5 23.5, 35 21"
+                  fill="none"
+                  stroke="#7f1d1d"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  opacity="0.4"
+                />
+                <circle cx="19" cy="35.5" r="5.2" fill="#ffffff" />
+                <rect
+                  x="27"
+                  y="34.5"
+                  width="27"
+                  height="9.2"
+                  rx="4.6"
+                  transform="rotate(-30 40.5 39.1)"
+                  fill="#ffffff"
+                />
+              </g>
             </svg>
           </div>
           <div>

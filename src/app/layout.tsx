@@ -15,7 +15,17 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "VerseFinder - Discover Bible Verses Through Voice",
   description: "Record yourself speaking a Bible verse, or upload an audio file to see our recognition in action. Just like Shazam for scripture.",
-  manifest: "/manifest.json",
+  manifest: "/manifest.json?v=xmas2",
+  icons: {
+    icon: [
+      { url: "/icon-192.png?v=xmas2", sizes: "192x192", type: "image/png" },
+      { url: "/icon.svg?v=xmas2", type: "image/svg+xml" },
+    ],
+    apple: [
+      { url: "/apple-icon.png?v=xmas2", sizes: "180x180", type: "image/png" },
+    ],
+    shortcut: ["/icon-192.png?v=xmas2"],
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
