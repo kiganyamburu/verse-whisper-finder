@@ -26,8 +26,38 @@ const Header = ({ onOpenHistory, onBrowseVerses, onHowItWorks }: HeaderProps) =>
           className="flex items-center gap-2 sm:gap-3 cursor-pointer select-none shrink-0"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
-          <div className="p-1.5 sm:p-2 bg-gradient-primary rounded-lg shadow-divine">
+          <div className="relative p-1.5 sm:p-2 bg-gradient-primary rounded-lg shadow-divine">
             <Book className="h-5 w-5 sm:h-6 sm:w-6 text-primary-foreground" />
+            {/* Festive Christmas Santa Cap */}
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 40 34"
+              className="absolute -top-2.5 -left-2 h-5 w-6 sm:h-6 sm:w-7 drop-shadow-sm pointer-events-none"
+              aria-hidden="true"
+            >
+              <path
+                d="M14 25 C12.5 19, 9.5 17, 6.5 19.5 C4.5 12, 10.5 6, 19.5 6 C26.5 6, 31 11, 30.5 18 Z"
+                fill="#dc2626"
+              />
+              <path
+                d="M14.5 21 C12.5 16.5, 13.5 11.5, 18 9.5"
+                fill="none"
+                stroke="#7f1d1d"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+                opacity="0.4"
+              />
+              <circle cx="5.8" cy="21" r="3.8" fill="#ffffff" />
+              <rect
+                x="11"
+                y="19"
+                width="21"
+                height="7"
+                rx="3.5"
+                transform="rotate(-30 21.5 22.5)"
+                fill="#ffffff"
+              />
+            </svg>
           </div>
           <div>
             <h1 className="text-lg sm:text-xl font-bold text-foreground leading-tight">VerseFinder</h1>
